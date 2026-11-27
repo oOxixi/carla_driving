@@ -35,3 +35,5 @@
 ## 汇报时保留的边界
 
 与基线相比，轻量学生在项目固定矩阵上达到 3% 线，但在定向新场景上仍暴露约束解码和回道执行问题。优先做跨路线、多 seed 的独立泛化验证；语音扩充后还缺全量音频同口径复测；语义改进要继续用独立冻结集合验证，不用 Dev 或少量跟车诊断替代。
+
+- [Local Challenge Cup handoff archive](local_handoff/README.md) for historical planning, voice evaluation notes, and layer diagnostics.
